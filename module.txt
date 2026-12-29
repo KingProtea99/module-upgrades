@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name upgrades
+version 0.1.0
+engine 0.9.74
+title Upgrades
+summary Pick one of three upgrades between rounds, for roguelikes and wave games
+category characters
+features Upgrades written as text, no code | Rarities, stacks and rerolls | Upgrades that need or exclude others | Speed, health and damage add up | Card screen with a time limit
+summary.ko 라운드 사이에 셋 중 하나를 고르는 강화, 로그라이크와 웨이브 게임용
+features.ko 코드 없이 글로 쓰는 강화 | 희귀도, 중첩, 다시 뽑기 | 선행 강화와 동시 보유 제한 | 속도, 체력, 피해량 합산 | 제한 시간이 있는 카드 화면
+tags roguelike perks rewards rounds ui
+icon gameplay
+requires sim 0.1
+with effects health matchflow

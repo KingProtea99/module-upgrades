@@ -1,0 +1,154 @@
+# MealKit UI (hand-written): the cards of an open offer, in the middle of the screen (upgrades module). View model: upgrades::UpgradesVm
+# (modules/upgrades/view/UpgradesView.h). Actions: upgrades.pick (a card; the action's list index is which), upgrades.reroll, upgrades.skip.
+# {rarity} is a number in conditions: 0 common, 1 rare, 2 epic, 3 legendary. Text: modules/upgrades/strings (a project line with the same key wins).
+@format ui 1
+style card_button
+  size hug 56
+  layout row
+  justify center
+  align center
+  padding 0 28
+  fill $button
+  stroke 1 $panelStroke
+  radius 10
+  on hover fill $buttonHover
+  on focus stroke 2 $accent
+end
+board upgrade_offer 1920 1080
+  navigation
+  frame offer
+    pos 260 240
+    size 1400 hug
+    constraints center center
+    visible open
+    layout column
+    align center
+    gap 28
+    text heading
+      role heading
+      key upgrades.heading
+      fontSize 44
+      color $text
+      shadow 0 2 8 0 #000000AA
+    end
+    frame cards
+      size hug hug
+      layout row
+      gap 24
+      align stretch
+      list cards
+      frame card
+        size 320 hug
+        min - 340
+        layout column
+        justify space-between
+        gap 18
+        padding 24
+        fill $panel
+        stroke 2 #9AA4B2
+        radius 16
+        shadow 0 12 40 0 #000000AA
+        button upgrades.pick
+        when {rarity} == 1 stroke 2 #4FA3FF
+        when {rarity} == 2 stroke 2 #B678FF
+        when {rarity} == 3 stroke 2 #FFB347
+        on hover fill $buttonHover
+        on focus fill $buttonHover
+        frame words
+          size fill hug
+          layout column
+          gap 14
+          frame head
+            size fill hug
+            layout row
+            align center
+            gap 10
+            text rarity
+              size fill hug
+              content {rarityText}
+              fontSize 20
+              color #B4BDCA
+              when {rarity} == 1 color #7DBBFF
+              when {rarity} == 2 color #CDA2FF
+              when {rarity} == 3 color #FFC673
+            end
+            text stacks
+              content {stacks}
+              visible stackable
+              fontSize 20
+              color $textDim
+            end
+          end
+          image picture
+            size 96 96
+            alignSelf center
+            src {icon}
+            visible hasIcon
+            fit contain
+          end
+          text title
+            size fill hug
+            content {title}
+            fontSize 30
+            color $text
+            maxLines 2
+            overflow ellipsis
+          end
+          text about
+            size fill hug
+            content {about}
+            fontSize 22
+            lineHeight 1.35
+            color $textDim
+          end
+        end
+        frame cap
+          size 44 44
+          alignSelf center
+          layout row
+          justify center
+          align center
+          fill #FFFFFF14
+          stroke 1 $panelStroke
+          radius 8
+          text key
+            content {key}
+            fontSize 24
+            color $text
+          end
+        end
+      end
+    end
+    text time
+      key upgrades.time
+      visible timed
+      fontSize 24
+      color $text
+      shadow 0 2 8 0 #000000AA
+    end
+    frame buttons
+      size hug hug
+      layout row
+      gap 16
+      frame reroll
+        style card_button
+        visible canReroll
+        button upgrades.reroll
+        text label
+          key upgrades.reroll
+          fontSize 24
+          color $text
+        end
+      end
+      frame skip
+        style card_button
+        button upgrades.skip
+        text label
+          key upgrades.skip
+          fontSize 24
+          color $text
+        end
+      end
+    end
+  end
+end

@@ -1,0 +1,10 @@
+# Upgrades module text. Read under the project's assets/strings/en.txt: a project line with the same key wins.
+@format strings 1
+upgrades.heading = Choose an upgrade
+upgrades.common = Common
+upgrades.rare = Rare
+upgrades.epic = Epic
+upgrades.legendary = Legendary
+upgrades.time = The first one is taken in {seconds} s
+upgrades.reroll = Reroll ({rerolls})
+upgrades.skip = Skip

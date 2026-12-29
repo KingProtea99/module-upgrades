@@ -1,0 +1,59 @@
+# Example upgrades (upgrades module docs). Copy this file to your project's assets/upgrades/ and change it.
+@format upgrades 1
+
+upgrade swift_boots
+  title Swift boots
+  about You move 10% faster.
+  maxStacks 5
+  speed 10
+
+upgrade thick_skin
+  title Thick skin
+  about 20% more health.
+  maxStacks 5
+  maxHealth 20
+
+upgrade sharp_blade
+  title Sharp blade
+  about Your hits deal 15% more damage.
+  maxStacks 5
+  damage 15
+
+upgrade iron_plates
+  title Iron plates
+  about You take 12% less damage, but move 4% slower.
+  rarity Rare
+  maxStacks 3
+  damageTaken -12
+  speed -4
+
+upgrade twin_blades
+  title Twin blades
+  about A second blade: 40% more damage.
+  rarity Epic
+  needs sharp_blade
+  damage 40
+
+upgrade glass_cannon
+  title Glass cannon
+  about Twice the damage. You take half as much again.
+  rarity Epic
+  firstRound 3
+  excludes iron_plates
+  damage 100
+  damageTaken 50
+
+upgrade second_heart
+  title Second heart
+  about Twice the health.
+  rarity Legendary
+  firstRound 4
+  maxHealth 100
+
+upgrade champion
+  title Champion's mark
+  about A gift for beating the boss.
+  rarity Legendary
+  onlyGiven true
+  damage 25
+  speed 10

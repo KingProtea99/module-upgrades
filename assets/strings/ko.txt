@@ -1,0 +1,10 @@
+# Upgrades module text (Korean). Read under the project's assets/strings/ko.txt: a project line with the same key wins.
+@format strings 1
+upgrades.heading = 강화를 하나 고르세요
+upgrades.common = 일반
+upgrades.rare = 희귀
+upgrades.epic = 영웅
+upgrades.legendary = 전설
+upgrades.time = {seconds}초 뒤에 첫 번째 강화가 자동으로 선택됩니다
+upgrades.reroll = 다시 뽑기 ({rerolls})
+upgrades.skip = 건너뛰기
