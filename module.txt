@@ -1,7 +1,7 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name upgrades
-version 0.1.0
+version 0.1.1
 engine 0.9.74
 title Upgrades
 summary Pick one of three upgrades between rounds, for roguelikes and wave games
