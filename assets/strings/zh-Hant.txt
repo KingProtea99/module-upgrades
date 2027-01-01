@@ -1,0 +1,9 @@
+@format strings 1
+upgrades.heading = 選擇一項強化
+upgrades.common = 普通
+upgrades.rare = 稀有
+upgrades.epic = 史詩
+upgrades.legendary = 傳說
+upgrades.time = {seconds} 秒後自動選擇第一項
+upgrades.reroll = 重抽（{rerolls}）
+upgrades.skip = 略過

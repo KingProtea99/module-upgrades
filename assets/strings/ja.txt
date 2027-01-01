@@ -1,0 +1,9 @@
+@format strings 1
+upgrades.heading = 強化を選んでください
+upgrades.common = コモン
+upgrades.rare = レア
+upgrades.epic = エピック
+upgrades.legendary = レジェンダリー
+upgrades.time = {seconds}秒後に最初の強化が自動で選ばれます
+upgrades.reroll = 引き直し ({rerolls})
+upgrades.skip = スキップ

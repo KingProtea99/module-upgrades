@@ -1,0 +1,9 @@
+@format strings 1
+upgrades.heading = Choisissez une amélioration
+upgrades.common = Commun
+upgrades.rare = Rare
+upgrades.epic = Épique
+upgrades.legendary = Légendaire
+upgrades.time = La première sera prise dans {seconds} s
+upgrades.reroll = Relancer ({rerolls})
+upgrades.skip = Passer

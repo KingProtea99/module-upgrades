@@ -1,0 +1,9 @@
+@format strings 1
+upgrades.heading = 选择一项强化
+upgrades.common = 普通
+upgrades.rare = 稀有
+upgrades.epic = 史诗
+upgrades.legendary = 传说
+upgrades.time = {seconds} 秒后自动选择第一项
+upgrades.reroll = 重新抽取（{rerolls}）
+upgrades.skip = 跳过
